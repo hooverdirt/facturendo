@@ -4,7 +4,7 @@
 
 <h1 align="center">facturendo</h1>
 
-<p align="center"><strong>Entering bills should be easy.</strong></p>
+<p align="center"><strong>My dog ate my bills.</strong></p>
 
 ## In one line
 
@@ -51,5 +51,5 @@ You can add multiple households too - that's up to you. I just want to take care
 - **Maybe**: read an invoice photo and fill in the bill for you (no cloud required). _OK, I made this up!_
 - **An animated GIF of a happy developer tracking his bills through facturendo.** Acceptance criteria: the developer is visibly happy; the bills are visibly tracked; nobody is crying. Status: blocked on finding a happy developer doing billing.
 
-## Still to decide
-- The tagline under the name (a few options): "Your bills, entered once." · "Bills, without the paperwork." · "The household bill book, self-hosted." · "For whoever got handed the bills.", "My dog ate my bills"
+## Still to decide actual slogan
+- The tagline under the name (a few options): "Your bills, entered once." · "Bills, without the paperwork." · "The household bill book, self-hosted." · "For whoever got handed the bills.", "Entering bills should be easy!"
