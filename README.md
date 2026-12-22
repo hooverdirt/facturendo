@@ -1,6 +1,10 @@
-# facturendo
+<p align="center">
+  <img src="docs/pics/logo/logo-collie.svg" alt="facturendo's logo: a border collie with a bitten bill in her mouth" width="160">
+</p>
 
-**Entering bills should be easy.**
+<h1 align="center">facturendo</h1>
+
+<p align="center"><strong>Entering bills should be easy.</strong></p>
 
 ## In one line
 
